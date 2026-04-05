@@ -13,7 +13,8 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/products")
-@CrossOrigin("*")
+//@CrossOrigin("*")
+@CrossOrigin(origins = {"http://127.0.0.1:5500", "http://localhost:5500"}, allowCredentials = "true")
 public class ProductController {
 //    1️⃣ @Autowired
 //    This tells Spring to automatically create and inject the productService object.

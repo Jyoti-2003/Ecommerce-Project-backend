@@ -36,7 +36,7 @@ public class OrderService {
 //        👉 It checks if the user exists in the database or not by the user ID.
 //        If the user exist, it will return a user object.
 //        If not found, it throws an error “User Not Found”.
-//        And lso we use lamda function here that will be present in "JAVA8"
+//        And also we use lamda function here that will be present in "JAVA8"
         User user=userRepository.findById(userId)
                     .orElseThrow(()->new RuntimeException("User Not Found"));
 

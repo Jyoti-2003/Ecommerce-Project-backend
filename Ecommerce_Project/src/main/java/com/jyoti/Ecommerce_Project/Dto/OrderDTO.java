@@ -14,7 +14,7 @@ import java.util.List;
 //        ### 💡 What is a DTO?
 //
 //A **DTO** is a simple Java class that contains only **data (fields + getters/setters)** — no business logic.
-//It is mainly used to **send or receive data** in APIs instead of exposing your full Entity.
+//It is mainly used to **send or receive data** in APIs instead of exposing your full Entity class.
 //
 //        ---
 //

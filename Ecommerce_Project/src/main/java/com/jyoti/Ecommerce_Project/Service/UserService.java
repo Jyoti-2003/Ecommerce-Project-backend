@@ -3,6 +3,7 @@ package com.jyoti.Ecommerce_Project.Service;
 import com.jyoti.Ecommerce_Project.Entity.User;
 import com.jyoti.Ecommerce_Project.Repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -48,7 +49,8 @@ public class UserService {
 
     public User loginUser(String email, String password) {
 //        check if a user is present in database or not through email.
-        User user=userRepository.findByEmail(email);
+        User user = userRepository.findByEmail(email)
+                .orElseThrow(() -> new UsernameNotFoundException("User not found: " + email));
 //👉 Check if the password entered by the user matches the password stored in the database.
         if(user != null && user.getPassword().equals(password))
         {

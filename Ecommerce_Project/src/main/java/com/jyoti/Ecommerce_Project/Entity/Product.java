@@ -1,9 +1,6 @@
 package com.jyoti.Ecommerce_Project.Entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
 //**************************** Step-6 ****************************
 //for Step-7 go to OrderRequest class in Entity folder.
@@ -19,6 +16,7 @@ public class Product {
     private double price;
 
 //    we provide image of product so we use image url.
+@Column(name = "image_url")
     private String imageUrl;
 //    This product belongs to which category means electronics,clothing etc.. .
     private String category;

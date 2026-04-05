@@ -45,6 +45,11 @@
 			<scope>test</scope>
 		</dependency>
 
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-security</artifactId>
+		</dependency>
+
 <!--		**************************** Step-19 ****************************-->
 <!--		for Step-20 go to OrderController class in Controller folder.-->
 
